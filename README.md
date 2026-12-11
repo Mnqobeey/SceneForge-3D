@@ -8,6 +8,8 @@
 
 A browser-based 3D learning studio. Learners describe a prop in plain language and SceneForge resolves it to a curated 3D model. They can also direct a presenter avatar in a virtual classroom, and use a built-in QA lab to test the matching logic.
 
+**Live demo:** [sceneforge-3d.vercel.app](https://sceneforge-3d.vercel.app)
+
 ![SceneForge landing](docs/images/landing.png)
 
 ## Modes
